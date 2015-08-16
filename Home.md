@@ -11,4 +11,5 @@ Welcome to the bkbtl-doc wiki!
 * [[Timing ru]] -- Растактовка, частоты, тайминги эмулятора BKBTL
 * [[Screenshots ru]] -- Снимки экрана
 * [[User Manual ru]] -- Руководство пользователя эмулятора BKBTL
+* [[Keyboard Mapping]]
 * [[Timing ru]] -- Растактовка, частоты, тайминги эмулятора BKBTL
