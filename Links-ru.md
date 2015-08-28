@@ -12,6 +12,7 @@
 * http://bk0010.narod.ru/bkgra/ -- "ЭЛЕКТРОНИКА БК-0010" И РАБОТА С ГРАФО-ТЕКСТОВОЙ ИНФОРМАЦИЕЙ
 * http://mailcom.com/bk0010/BK-0011M.html -- БК-0011М. РУКОВОДСТВО СИСТЕМНОГО ПРОГРАММИСТА
 * http://simulators.narod.ru/bookbk.htm -- Алексей Донской. Программирование на БК-0010-01
+* [Электроника БК-0010. Язык "Бейсик". Описание языка. 1985](https://github.com/nzeemin/bkbtl-doc/blob/master/ROM%20sources/BASIC%201987/BASMSX.TXT)
 
 ### Программы для БК
 
