@@ -1,3 +1,10 @@
+
+### BK keyboard scan codes
+
+![](https://github.com/nzeemin/bkbtl-doc/blob/master/KeyboardMapping.png)
+
+### Keyboard Mapping in BKBTL emulator
+
 BK keyboard to PC/Mac keyboard mapping.
 
 |  **BK key** |  **PC/Mac key**  |
@@ -13,7 +20,7 @@ BK keyboard to PC/Mac keyboard mapping.
 |  `ШАГ`      |  F8  |
 |  `СБР`      |  Delete  |
 
-#### Special Shortcuts
+Special Shortcuts:
 
 * F9 -- Run / Stop
 * F10 -- Step Over
