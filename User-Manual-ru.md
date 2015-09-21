@@ -90,4 +90,20 @@ TODO
 Красным цветом везде отмечены ячейки памяти, которые изменились после очередного шага или прогона. Перед шагом/запуском сохраняется состояние всей памяти и регистров процессоров, что позволяет о каждой ячейке сказать, изменилась ли она.
 
 Список команд отладочной консоли выдается по команде `h`:
+```
+Console command list:
+  c          Clear console log
+  dXXXXXX    Disassemble from address XXXXXX
+  g          Go; free run
+  gXXXXXX    Go; run processor until breakpoint at address XXXXXX
+  m          Memory dump at current address
+  mXXXXXX    Memory dump at address XXXXXX
+  mrN        Memory dump at address from register N; N=0..7
+  r          Show register values
+  rN         Show value of register N; N=0..7,ps
+  rN XXXXXX  Set register N to value XXXXXX; N=0..7,ps
+  s          Step Into; executes one instruction
+  so         Step Over; executes and stops after the current instruction
+  u          Save memory dump to file memdumpXPU.bin
+```
 TODO
