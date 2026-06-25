@@ -15,6 +15,8 @@ TODO
  * `/sound` `/soundon` — Включение звука
  * `/nosound` `/soundoff` — Выключение звука
  * `/diskX:filePath` — Подключение образа диска по пути `filePath` в качестве диска `X`; X = A..D
+ * `/conf:confName` — Выбор конфигурации; confName это одно из: `BK-0010-BASIC`, `BK-0010-FOCAL`, `BK-0010-FDD`, `BK-0011M`, `BK-0011M-FDD`
+ * `/state:filePath` — Загрузка сохранённого состояния
 
 ## БК-0010: Загрузка и запуск BIN
 
@@ -60,7 +62,7 @@ TODO
 
 ## Конфиграции
 
-### BK 0010.01 BASIC
+### BK 0010.01 BASIC (BK-0010-BASIC)
 
 БК-0010.01 с языком Бейсик в ПЗУ.
 
@@ -75,7 +77,7 @@ TODO
 |  160000-177577  |  8 КБ ПЗУ Бейсика 3  |
 |  177600-177777  |  регистры            |
 
-### BK 0010.01 FOCAL
+### BK 0010.01 FOCAL (BK-0010-FOCAL)
 
 БК-0010.01 с блоком МСТД -- Фокал и тесты в ПЗУ.
 
@@ -90,7 +92,7 @@ TODO
 |  160000-177577  |  8 КБ ПЗУ тестов  |
 |  177600-177777  |  регистры  |
 
-### BK 0010.01 FDD
+### BK 0010.01 FDD (BK-0010-FDD)
 
 БК-0010.01 с блоком КНГМД с дополнительными 16 КБ ОЗУ.
 
@@ -105,7 +107,7 @@ TODO
 |  160000-167777  |  4 КБ ПЗУ драйвера НГМД  |
 |  170000-177777  |  регистры  |
 
-### BK 0011M
+### BK 0011M (BK-0011M)
 
 Карта памяти:
 
@@ -118,7 +120,7 @@ TODO
 |  160000-167777  |  4? КБ ПЗУ МСТД  |
 |  170000-177777  |  регистры  |  
 
-### BK 0011M FDD
+### BK 0011M FDD (BK-0011M-FDD)
 
 Карта памяти:
 
@@ -145,9 +147,10 @@ TODO
 ```
 Console command list:
   c          Clear console log
+  d          Disassemble from PC; use D for short format
   dXXXXXX    Disassemble from address XXXXXX
   g          Go; free run
-  gXXXXXX    Go; run processor until breakpoint at address XXXXXX
+  gXXXXXX    Go; run and stop at address XXXXXX
   m          Memory dump at current address
   mXXXXXX    Memory dump at address XXXXXX
   mrN        Memory dump at address from register N; N=0..7
@@ -156,6 +159,11 @@ Console command list:
   rN XXXXXX  Set register N to value XXXXXX; N=0..7,ps
   s          Step Into; executes one instruction
   so         Step Over; executes and stops after the current instruction
+  b          List all breakpoints
+  bXXXXXX    Set breakpoint at address XXXXXX
+  bcXXXXXX   Remove breakpoint at address XXXXXX
+  bc         Remove all breakpoints
   u          Save memory dump to file memdumpXPU.bin
+  mo         Type MO<Enter> (BASIC) or P M<Enter> (FOCAL) to exit to Monitor
 ```
 TODO
